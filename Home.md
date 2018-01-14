@@ -1,0 +1,3 @@
+Welcome to the Ionic-3-Taxi-booking-App-Similar-to-Uber-and-Taxify.-Contains-User-app-Driver-app-and-a-web-admin. wiki!
+![](https://s3.amazonaws.com/ionic-marketplace/taxi-booking-app-similar-to-uber-and-taxify-contains-user-app-driver-app-and-a-web-admin-/screenshot_1.png)
+https://s3.amazonaws.com/ionic-marketplace/taxi-booking-app-similar-to-uber-and-taxify-contains-user-app-driver-app-and-a-web-admin-/screenshot_2.png
